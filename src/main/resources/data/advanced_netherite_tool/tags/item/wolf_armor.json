@@ -1,0 +1,10 @@
+{
+  "values": [
+    "advanced_netherite_tool:netherite_wolf_armor",
+    "advanced_netherite_tool:netherite_iron_wolf_armor",
+    "advanced_netherite_tool:netherite_gold_wolf_armor",
+    "advanced_netherite_tool:netherite_emerald_wolf_armor",
+    "advanced_netherite_tool:netherite_diamond_wolf_armor"
+  ],
+  "replace": false
+}

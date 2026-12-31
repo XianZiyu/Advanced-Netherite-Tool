@@ -1,0 +1,13 @@
+{
+  "layers": {
+    "horse_body": [
+      { "texture": "advanced_netherite_tool:netherite_iron" }
+    ],
+    "nautilus_body": [
+      { "texture": "advanced_netherite_tool:netherite_iron" }
+    ],
+    "wolf_body": [
+      { "texture": "advanced_netherite_tool:netherite_iron" }
+    ]
+  }
+}

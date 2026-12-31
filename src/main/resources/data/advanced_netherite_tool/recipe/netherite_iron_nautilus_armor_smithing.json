@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "minecraft:netherite_nautilus_armor",
+  "addition": "#advancednetherite:upgrade_to_netherite_iron",
+  "result": {
+    "id": "advanced_netherite_tool:netherite_iron_nautilus_armor"
+  }
+}

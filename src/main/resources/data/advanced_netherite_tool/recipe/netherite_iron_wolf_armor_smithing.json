@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "advanced_netherite_tool:netherite_wolf_armor",
+  "addition": "#advancednetherite:upgrade_to_netherite_iron",
+  "result": {
+    "id": "advanced_netherite_tool:netherite_iron_wolf_armor"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "values": [
+    "advanced_netherite_tool:netherite_iron_horse_armor",
+    "advanced_netherite_tool:netherite_iron_wolf_armor",
+    "advanced_netherite_tool:netherite_iron_nautilus_armor",
+    "advanced_netherite_tool:netherite_gold_horse_armor",
+    "advanced_netherite_tool:netherite_gold_wolf_armor",
+    "advanced_netherite_tool:netherite_gold_nautilus_armor",
+    "advanced_netherite_tool:netherite_emerald_horse_armor",
+    "advanced_netherite_tool:netherite_emerald_wolf_armor",
+    "advanced_netherite_tool:netherite_emerald_nautilus_armor",
+    "advanced_netherite_tool:netherite_diamond_horse_armor",
+    "advanced_netherite_tool:netherite_diamond_wolf_armor",
+    "advanced_netherite_tool:netherite_diamond_nautilus_armor",
+    "advanced_netherite_tool:netherite_wolf_armor"
+  ],
+  "replace": false
+}
